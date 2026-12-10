@@ -137,7 +137,7 @@
   /* ── SERVICES ── */
   .cards-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 24px;
   }
   .card {
@@ -177,6 +177,10 @@
     border-radius: 12px;
     padding: 32px 24px;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     transition: all 0.2s ease-in-out;
   }
   .stat-card:hover {
@@ -397,7 +401,7 @@
           <div class="hero-title-item">치원컨설팅 대표</div>
           <div class="hero-title-item">상상우리 AI컨설턴트</div>
         </div>
-        <p class="hero-slogan">금융 35년, M&amp;A와 전략의 깊이를 더하다</p>
+        <p class="hero-slogan">금융·M&amp;A 35년, AI로 깊이를 더하다</p>
         <div class="hero-cta">
           <a href="mailto:hbmoon21@gmail.com" class="btn btn-primary">이메일 문의</a>
           <a href="tel:010-2098-9358" class="btn btn-outline">전화 연결</a>
@@ -414,6 +418,10 @@
     <h2 class="section-title">컨설팅 서비스</h2>
     <div class="cards-grid">
       <div class="card">
+        <div class="card-title">AX 컨설팅</div>
+        <div class="card-desc">AI 업무자동화(AX)</div>
+      </div>
+      <div class="card">
         <div class="card-title">M&amp;A 자문</div>
         <div class="card-desc">매각·매수 자문, 인수금융 주선, 딜 구조설계</div>
       </div>
@@ -422,7 +430,7 @@
         <div class="card-desc">투자, 융자, 정책자금, 수출</div>
       </div>
       <div class="card">
-        <div class="card-title">창업컨설팅 기타</div>
+        <div class="card-title">창업 컨설팅 기타</div>
         <div class="card-desc">사업계획서, 법인 설립, 인증, 소상공인</div>
       </div>
     </div>
@@ -437,11 +445,10 @@
     <div class="stats-grid">
       <div class="stat-card">
         <div class="stat-number stat-number-lg">35년</div>
-        <div class="stat-desc">금융 경력</div>
+        <div class="stat-desc">금융, 전략, 구조조정</div>
       </div>
       <div class="stat-card">
-        <div class="stat-number stat-number-md">17년</div>
-        <div class="stat-desc">M&amp;A · 전략 · 구조조정</div>
+        <div class="stat-number stat-number-md">AX 컨설팅</div>
       </div>
     </div>
   </div>
@@ -480,6 +487,10 @@
     <h2 class="section-title">주요 실적</h2>
     <div class="track-list">
       <div class="track-item">
+        <span class="track-tag">AX</span>
+        <span class="track-content">네오누리콤, 인사이드아트, 희망드림상담 등</span>
+      </div>
+      <div class="track-item">
         <span class="track-tag">매각자문</span>
         <span class="track-content">금호타이어, LG증권, 대우증권, 현대시멘트 등</span>
       </div>
@@ -510,7 +521,7 @@
         <ul class="activities-list">
           <li>자문위원(관악중소벤처진흥원)</li>
           <li>평가위원(서울경제진흥원, 경상북도경제진흥원, 서울연구원, 안산시 상권활성화재단)</li>
-          <li>멘토(전남으뜸창업,한국핀테크지원센터)</li>
+          <li>멘토(전남으뜸창업, 한국핀테크지원센터, 모두의 창업)</li>
           <li>춘천시 기업유치위원회 위원</li>
           <li>컨설턴트(대전신보, 한국환경산업기술원)</li>
         </ul>
@@ -556,6 +567,7 @@
           <div class="cert-item">경영지도사</div>
           <div class="cert-item">창업보육전문매니저</div>
           <div class="cert-item">회생기업경영관리사</div>
+          <div class="cert-item">AI디지털튜터</div>
         </div>
       </div>
     </div>
