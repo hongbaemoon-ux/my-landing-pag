@@ -16,7 +16,7 @@
 * \[x] Hero 섹션: 이름(한글·영문), 직함 2개, 슬로건 1줄, CTA 버튼 2개(이메일·전화)를 표시한다. 직함 2개의 font-size는 20px로 표시한다
 * \[x] Services 섹션: 컨설팅 서비스 4종을 카드로 표시한다. Hero 다음에 바로 위치한다.
 * \[x] Stats 섹션: 카드 2개를 표시한다. Services 다음에 위치한다.
-* \[x] Stats 카드의 모든 텍스트는 숫자와 동일한 폰트(Noto Serif KR, font-weight 700, font-size 26px)로 표시한다.
+* \[x] Stats 카드의 모든 텍스트는 숫자와 동일한 폰트(Noto Serif KR, font-weight 700, font-size 18px)로 표시한다.
 * \[x] Career 섹션: 산업은행 커리어 4개 항목을 카드 그리드로 표시한다. 카드 순서는 기업금융 → 조사분석 → M\&A·전략·구조조정→ 기타  순이다.
 * \[x] Track Record 섹션: 주요 실적 5를 태그+설명 형태의 리스트로 표시한다.
 * \[x] Activities 섹션: 대외활동을 현재(現) / 이전(前)으로 분리하여 표시한다.
@@ -151,7 +151,7 @@
 * \[x] Services 카드가 4개이다.
 * \[x] Stats 섹션이 Services 다음에 위치한다.
 * \[x] Stats 카드가 2개이다.
-* \[x] Stats 카드의 모든 텍스트가 동일한 폰트(Noto Serif KR, 26px)이다.
+* \[x] Stats 카드의 모든 텍스트가 동일한 폰트(Noto Serif KR, 18px)이다.
 * \[x] Career 카드가 4개이고 순서가 기업금융 → 조사분석 → M\&A·전략·구조조정 → 기타  이다.
 * \[x] Track Record 항목이 5개이고 태그가 분리되어 있다.
 * \[x] 대외활동이 현재(現)와 이전(前)으로 구분되어 표시된다.
